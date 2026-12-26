@@ -172,7 +172,7 @@ by the trained model when the application is executed.
 
 ## Application Screenshot
 
-![SMS Message Triage Application]([screenshots/application.png](https://github.com/neomthembu25-maker/SWYNEX-Model-or-API-Integration/blob/main/screenshots/Screenshot_26-12-2026_16184_localhost.jpeg))
+![SMS Message Triage Application](https://github.com/neomthembu25-maker/SWYNEX-Model-or-API-Integration/blob/main/screenshots/Screenshot_26-12-2026_16184_localhost.jpeg)
 
 ## Project Structure
 
